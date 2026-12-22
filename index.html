@@ -514,7 +514,7 @@ ensure();route();
 </script>
 <style>
 /* whole video, never cropped */
-.hero.vh{background:#0d1a24!important;min-height:0!important;padding:0!important;display:block!important;aspect-ratio:16/9;width:100%;max-width:calc((100vh - 120px)*16/9);margin:0 auto!important}
+.hero.vh{background:#0d1a24!important;min-height:0!important;padding:0!important;display:block!important;aspect-ratio:16/9;width:100%;max-width:none;margin:0!important}
 .vh video{object-fit:contain!important}.vh #h3d{height:100%!important}
 .vh .wrap{position:absolute!important;left:0;top:0;padding-top:4%;pointer-events:none}.vh .wrap .btn{pointer-events:auto}
 .vh .bg::after{background:linear-gradient(160deg,#0d1a24b3 0,#0d1a244d 30%,transparent 55%)!important}
@@ -666,7 +666,7 @@ header .logo svg{background:linear-gradient(135deg,#2f86f0,#0B2A4A)!important}
 input,select,textarea{border-radius:12px!important;transition:border-color .2s,box-shadow .2s}
 input:focus,select:focus,textarea:focus{border-color:var(--blue)!important;box-shadow:0 0 0 4px #1e6fd922}
 /* home video */
-.hero.vh{border-radius:22px!important;overflow:hidden;margin:18px auto 0!important;box-shadow:0 30px 70px #0b2a4a40}
+.hero.vh{border-radius:0!important;overflow:hidden;margin:0!important;box-shadow:none}
 @media(max-width:800px){.hero.vh{border-radius:0!important;margin:0!important}}
 .vh .btn{background:var(--gold)!important;color:var(--navy)!important}
 .hsearch .sbox{border-radius:24px!important;border:1px solid #dfe9f8!important;box-shadow:0 24px 50px #0b2a4a1f!important;background:#fff}
