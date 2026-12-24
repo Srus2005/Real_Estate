@@ -1,4 +1,4 @@
-/* LIVORA LISTINGS
+/* YG PROPERTIES LISTINGS
    Edit a home here, save the file, then refresh the website.
 
    To add a home: copy one block from { to }, paste it below the last one, and change the details.
@@ -8,7 +8,7 @@
    category     Single Family, Multi Family, Farmhouse, Flats and Apartments, Bungalows and Villas,
                 Penthouses, Residential Plots, Commercial Properties, Offices and Shops
    status       Available, Completed, Ready to Move, Under Construction, Upcoming, Booked, Sold, Rented
-   location     "City, State, USA" (homes outside the US are not shown)
+   location     "City, State, Country"; published properties appear in the properties section
    price        in US dollars, or 0 to leave it blank
    area         in square feet, or 0 to show "Size TBA"
    photos       files from the images folder, for example ["images/4-hemlock-dr.jpg"]
